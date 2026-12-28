@@ -1,41 +1,97 @@
-doc "Awesome Name" {
+doc "Awesome WordPress Headless" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1031094064.svg)](https://doi.org/10.5281/zenodo.19682096) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of resources, tools, frameworks, and guides for building headless WordPress websites.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Headless WordPress separates the WordPress backend (content management) from the frontend presentation layer. This approach allows developers to use modern frameworks (React, Vue, Svelte, etc.) while leveraging WordPress as a CMS via REST or GraphQL APIs.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Overview" {
+    | - [What is Headless WordPress?](https://wordpress.org/support/article/headless-wordpress/)
+    | - [Decoupled WordPress Explained](https://kinsta.com/blog/headless-wordpress/)
+    | - [REST API Handbook](https://developer.wordpress.org/rest-api/)
+    | - [GraphQL with WPGraphQL](https://www.wpgraphql.com/)
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "API Access" {
+    | - [WordPress REST API](https://developer.wordpress.org/rest-api/) – Native API for accessing content and data.
+    | - [WPGraphQL](https://www.wpgraphql.com/) – GraphQL server for WordPress.
+    | - [WPGraphQL JWT Authentication](https://github.com/wp-graphql/wp-graphql-jwt-authentication) – JWT authentication for GraphQL.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Frontend Frameworks" {
+    | - [Next.js](https://nextjs.org/) – Great for static or SSR frontends with WordPress data.
+    | - [Nuxt](https://nuxtjs.org/) – Vue.js framework for building fast websites.
+    | - [Gatsby](https://www.gatsbyjs.com/) – React-based static site generator with WordPress integration.
+    | - [SvelteKit](https://kit.svelte.dev/) – Modern, fast, and lightweight.
+    | - [Astro](https://astro.build/) – A performant, modern way to use WordPress data in any frontend.
+  }
+
+  section "Starters & Boilerplates" {
+    | - [Next.js + WPGraphQL Starter](https://github.com/colbyfayock/next-wordpress-starter)
+    | - [Gatsby Starter WordPress Blog](https://github.com/gatsbyjs/gatsby-starter-wordpress-blog)
+    | - [WPGraphQL + Next.js Example](https://github.com/wp-graphql/headless-wp-starter)
+  }
+
+  section "Deployment Platforms" {
+    | - [Vercel](https://vercel.com/) – Ideal for Next.js, supports edge rendering and API routes.
+    | - [Netlify](https://www.netlify.com/) – Great for static builds (e.g. Gatsby).
+    | - [Cloudflare Pages](https://pages.cloudflare.com/) – Fast, global, and Git-integrated.
+  }
+
+  section "Headless Hosting" {
+    | - [WordPress VIP](https://wpvip.com/) – Enterprise-grade headless WordPress hosting.
+    | - [Strattic](https://www.strattic.com/) – Static site generator and deployment platform for WordPress.
+    | - [WPEngine Atlas](https://wpengine.com/atlas/) – Managed headless WordPress solution.
+  }
+
+  section "Authentication" {
+    | - [JWT Authentication for WP REST API](https://wordpress.org/plugins/jwt-authentication-for-wp-rest-api/)
+    | - [OAuth2 for WordPress](https://wordpress.org/plugins/oauth2-provider/)
+    | - [GraphQL Auth Plugin](https://github.com/wp-graphql/wp-graphql-jwt-authentication)
+  }
+
+  section "Plugins & Tools" {
+    | - [WPGraphQL](https://www.wpgraphql.com/)
+    | - [WPGraphQL for ACF](https://github.com/wp-graphql/wp-graphql-acf)
+    | - [WPGraphQL for Yoast SEO](https://github.com/wp-graphql/wp-graphql-yoast-seo)
+    | - [WPGraphQL for WooCommerce](https://github.com/wp-graphql/wp-graphql-woocommerce)
+    | - [WPGraphQL Gutenberg](https://github.com/pristas-peter/wp-graphql-gutenberg)
+  }
+
+  section "Tutorials & Guides" {
+    | - [How to Use WordPress as a Headless CMS with Next.js](https://colbyfayock.com/tutorials/headless-wordpress-nextjs/)
+    | - [Gatsby + WordPress Source Plugin Guide](https://www.gatsbyjs.com/docs/how-to/sourcing-data/sourcing-from-wordpress/)
+    | - [Complete Guide to WPGraphQL](https://www.wpgraphql.com/docs/)
+    | - [WPEngine Headless Docs](https://developers.wpengine.com/headless/)
+  }
+
+  section "Examples & Case Studies" {
+    | - [JAMstack.org – Headless WordPress Example](https://jamstack.org/examples/headless-wordpress/)
+    | - [Smashing Magazine Case Study](https://www.smashingmagazine.com/2020/04/headless-wordpress-site/)
+    | - [Faust.js Example Site](https://github.com/wpengine/faustjs)
+  }
+
+  section "Related Lists" {
+    | - [Awesome WordPress](https://github.com/brandonhimpfen/awesome-wordpress)
+    | - [Awesome JAMstack](https://github.com/brandonhimpfen/awesome-jamstack)
+    | - [Awesome Headless CMS](https://github.com/brandonhimpfen/awesome-headless-cms)
+    | - [Awesome Static Website Services](https://github.com/brandonhimpfen/awesome-static-website-services)
   }
 
   section "Contribute" {
@@ -45,17 +101,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
